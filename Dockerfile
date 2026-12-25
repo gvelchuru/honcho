@@ -25,7 +25,7 @@ COPY uv.lock pyproject.toml /app/
 #   docker build --build-arg INSTALL_LANCEDB=true .
 ARG INSTALL_LANCEDB=false
 ARG INSTALL_SURPRISAL=false
-RUN --mount=type=cache,target=/root/.cache/uv \
+RUN --mount=type=cache,id=uv-cache,target=/root/.cache/uv \
     set --; \
     case "$INSTALL_LANCEDB" in \
         true) set -- "$@" --extra lancedb ;; \
