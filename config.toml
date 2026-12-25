@@ -96,7 +96,7 @@ model = "text-embedding-3-small"
 
 # Optional module-level endpoint overrides
 [embedding.model_config.overrides]
-base_url = "http://litellm-proxy.railway.internal:4000/v1"
+base_url = "http://litellm-proxy.railway.internal:8080/v1"
 api_key_env = "EMBEDDING_API_KEY"
 
 # Deriver settings
@@ -140,7 +140,7 @@ transport = "openai"
 model = "glm-5.3-flash"
 
 [deriver.model_config.overrides]
-base_url = "http://litellm-proxy.railway.internal:4000/v1"
+base_url = "http://litellm-proxy.railway.internal:8080/v1"
 api_key_env = "LITELLM_MASTER_KEY"
 # temperature = 0.0
 # thinking_effort = "minimal"
@@ -188,7 +188,7 @@ transport = "openai"
 model = "glm-5.3-flash"
 
 [dialectic.levels.minimal.model_config.overrides]
-base_url = "http://litellm-proxy.railway.internal:4000/v1"
+base_url = "http://litellm-proxy.railway.internal:8080/v1"
 api_key_env = "LITELLM_MASTER_KEY"
 
 [dialectic.levels.low]
@@ -200,7 +200,7 @@ transport = "openai"
 model = "glm-5.3-flash"
 
 [dialectic.levels.low.model_config.overrides]
-base_url = "http://litellm-proxy.railway.internal:4000/v1"
+base_url = "http://litellm-proxy.railway.internal:8080/v1"
 api_key_env = "LITELLM_MASTER_KEY"
 
 [dialectic.levels.medium]
@@ -211,7 +211,7 @@ transport = "openai"
 model = "glm-5.3-flash"
 
 [dialectic.levels.medium.model_config.overrides]
-base_url = "http://litellm-proxy.railway.internal:4000/v1"
+base_url = "http://litellm-proxy.railway.internal:8080/v1"
 api_key_env = "LITELLM_MASTER_KEY"
 
 [dialectic.levels.high]
@@ -222,7 +222,7 @@ transport = "openai"
 model = "glm-5.3-flash"
 
 [dialectic.levels.high.model_config.overrides]
-base_url = "http://litellm-proxy.railway.internal:4000/v1"
+base_url = "http://litellm-proxy.railway.internal:8080/v1"
 api_key_env = "LITELLM_MASTER_KEY"
 
 [dialectic.levels.max]
@@ -233,7 +233,7 @@ transport = "openai"
 model = "glm-5.3-flash"
 
 [dialectic.levels.max.model_config.overrides]
-base_url = "http://litellm-proxy.railway.internal:4000/v1"
+base_url = "http://litellm-proxy.railway.internal:8080/v1"
 api_key_env = "LITELLM_MASTER_KEY"
 
 # [dialectic.levels.max.model_config.fallback]
@@ -254,7 +254,7 @@ transport = "openai"
 model = "glm-5.3-flash"
 
 [summary.model_config.overrides]
-base_url = "http://litellm-proxy.railway.internal:4000/v1"
+base_url = "http://litellm-proxy.railway.internal:8080/v1"
 api_key_env = "LITELLM_MASTER_KEY"
 # thinking_effort = "minimal"
 # thinking_budget_tokens = 1024
